@@ -29,11 +29,11 @@
             <h2>Los personajes</h2>
             <ol>
             <li>Rick Grimes:  El líder original del grupo principal, un hombre moral que hará cualquier cosa para proteger a su familia y amigos.</li>
-            <img src="rick.webp" width="250" height="250" alt="Max Caulfield">
+            <img src="rick.webp" width="250" height="250" alt="Rick Grimes">
             <li>Daryl Dixon:  Experto rastreador y superviviente. Es uno de los personajes más leales y queridos, comenzando como un marginado para convertirse en el pilar del grupo.</li>
-            <img src="daryl.jpg"  width="250" height="250" alt="Chloe Price">
+            <img src="daryl.jpg"  width="250" height="250" alt="Daryl Dixon">
             <li>Carol Peletier:  Una mujer que pasa de ser una ama de casa maltratada a una de las supervivientes más calculadoras, letales e ingeniosas del grupo.</li>
-            <img src="carol.jpg"  width="250" height="250" alt="Rachel Amber">
+            <img src="carol.jpg"  width="250" height="250" alt="Carol Peletier">
             </ol>
             
             <article>
