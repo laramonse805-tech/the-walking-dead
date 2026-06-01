@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The walking dead</title>
+</head>
+<body>
+    <header>
+        <h1>The walking dead.</h1>
+        <p>Personajes centrales y su fin.</p>
+    </header>
+
+    <nav>
+        <ul>
+        <li><a href="#resumen">Resumen</a></li>
+        <li><a href="#personajes">Personajes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="resumen">
+            <h2>Breve resumen:</h2>
+            <p>The Walking Dead es una historia de drama y terror postapocalíptico que sigue a un grupo de personas que intentan sobrevivir tras un virus letal que convierte a los muertos en criaturas caníbales, conocidos como "caminantes". Más que una historia de zombis, se centra en cómo la humanidad se adapta, cambia y a menudo se vuelve más peligrosa que los propios no muertos.</p>
+        </section>
+
+        <section id="personajes">
+            <h2>Los personajes</h2>
+            <ol>
+            <li>Rick Grimes:  El líder original del grupo principal, un hombre moral que hará cualquier cosa para proteger a su familia y amigos.</li>
+            <img src="rick.webp" width="250" height="250" alt="Max Caulfield">
+            <li>Daryl Dixon:  Experto rastreador y superviviente. Es uno de los personajes más leales y queridos, comenzando como un marginado para convertirse en el pilar del grupo.</li>
+            <img src="daryl.jpg"  width="250" height="250" alt="Chloe Price">
+            <li>Carol Peletier:  Una mujer que pasa de ser una ama de casa maltratada a una de las supervivientes más calculadoras, letales e ingeniosas del grupo.</li>
+            <img src="carol.jpg"  width="250" height="250" alt="Rachel Amber">
+            </ol>
+            
+            <article>
+                <h3>La relación de los tres en la serie:</h3>
+                <p>Rick, Carol y Daryl forman el núcleo emocional y de liderazgo más fuerte de la serie, evolucionando desde la desconfianza inicial hasta convertirse en una familia incondicional unida por el trauma y la supervivencia. Mientras Rick y Daryl desarrollan una hermandad implacable basada en la lealtad absoluta y el combate, Daryl y Carol forjan el lazo afectivo más profundo y duradero de la franquicia tras apoyarse mutuamente en sus pérdidas más oscuras. Por su parte, la relación entre Rick y Carol transiciona del conflicto moral y el destierro al respeto mutuo absoluto, consolidándose como los estrategas más fríos y pragmáticos del grupo, dispuestos a sacrificarlo todo por proteger a los suyos.</p>
+            </article>
+
+            <article>
+                <h3>El final de the walking dead:</h3>
+                <p>El final de la serie original concluye con la caída de la gobernadora Pamela Milton y la salvación de la Mancomunidad mediante una explosión que destruye a una gigantesca horda de caminantes, permitiendo que un año después las comunidades prosperen en paz bajo el liderazgo de Ezekiel. El emotivo cierre incluye la trágica muerte de Rosita tras ser mordida, una tregua silenciosa entre Maggie y Negan, y la emotiva despedida de Daryl, quien se marcha en su motocicleta a explorar el mundo tras dejar a salvo a los hijos de Rick. Finalmente, el episodio conecta con el futuro de la franquicia al revelar que Rick Grimes y Michonne siguen vivos en diferentes lugares, abriendo paso directamente a sus series derivadas.</p>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <h4>Contacto</h4>
+            <p>Ponte en contacto con nosotros para más información.</p>
+            <p>Email: montserrat.lara@gmail.com</p>
+            <p>Teléfono: +56 9 1111 1111</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
